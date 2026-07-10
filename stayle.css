@@ -1,0 +1,60 @@
+*{
+  
+}
+body{
+   height: 100vh;
+   background-color: red;
+}
+.cards{
+     background-color: #F1F2EFF1;
+
+   border-top: 1px black solid;
+   border-bottom: 1px black solid;
+}
+
+.div1{
+
+   height: 100%;
+   width: 100%;
+
+
+display: grid;
+grid-template-columns: repeat(auto-fill,minmax(400px,1fr));
+ 
+}
+.div1 div{
+   background-color: white;
+height: 250px;
+   width: 33%;
+   margin-left: 40px;
+   margin-top: 10px;
+   transition: 0.5s;
+   animation-name: card;
+   animation-duration: 5s;
+
+min-height: 400px;
+min-width: 350px;
+}
+img{
+   margin-top: 20px;
+   margin-left: 10px;
+   width: 15%;
+}
+.cards h3,p{
+margin-left: 10px;
+font-family: sans-serif;
+}
+.div1 div:hover{
+   transform: scale(1.1);
+}
+@keyframes card{
+   0%{
+opacity: 0;
+   }
+   100%{
+opacity: 1;
+   }
+}
+.cards h1{
+   margin-left: 10px;
+}
